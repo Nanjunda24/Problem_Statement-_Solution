@@ -10,7 +10,7 @@ class Account:
     def deposite(self,amount):
         if amount  > 0:
             self._balance += amount
-            print("Account balcne after deposition of Rs. : ",self._balance)
+            print("Account balcne after deposition of Rs.: ",self._balance)
         else:
             print("Deposition amount should be greater than 0")
 
