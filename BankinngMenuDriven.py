@@ -8,7 +8,7 @@ class Bank:
     def deposite(self,amount):
         if amount > 0:
             self.balance += amount
-            print("Account balance after deposition: ",self.balance)
+            print("Account balance  after deposition: ",self.balance)
         else:  
             print("Deposition amount should be positive !!!")
     def withdraw(self , amount):
